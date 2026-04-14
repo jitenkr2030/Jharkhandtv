@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useEffect } from 'react'
-import { Plus, Edit, Trash2, User, Child, Check } from 'lucide-react'
+import { Plus, Edit, Trash2, User, Baby, Check } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
@@ -191,7 +191,7 @@ export function ProfileManager({ userId, onProfileSelect, selectedProfileId }: P
                 <Avatar className="w-20 h-20 mx-auto mb-3">
                   <AvatarImage src={profile.avatar} />
                   <AvatarFallback className="text-3xl bg-gradient-to-br from-red-600 to-orange-600">
-                    {profile.isKids ? <Child className="w-10 h-10" /> : <User className="w-10 h-10" />}
+                    {profile.isKids ? <Baby className="w-10 h-10" /> : <User className="w-10 h-10" />}
                   </AvatarFallback>
                 </Avatar>
                 {selectedProfileId === profile.id && (
